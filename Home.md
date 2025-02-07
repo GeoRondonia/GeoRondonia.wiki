@@ -1,4 +1,4 @@
-Welcome to the GeoRondonia wiki!
+
 <!-- PROJECT LOGO -->
 <p align="center">
     <img src="images/logo-geo_original.png" alt="Logo" width="90" height="75">
