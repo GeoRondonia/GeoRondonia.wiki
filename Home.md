@@ -1,7 +1,7 @@
 
 <!-- PROJECT LOGO -->
 <p align="center">
-    <img src="images/logo-geo_original.png" alt="Logo" width="90" height="75">
+    <img src="https://github.com/user-attachments/assets/070b1a59-b926-4d04-8794-43122b1a8d84" alt="Logo" width="90" height="75">
   <h3 align="center">GeoRondônia</h3>
   <p align="center">
     <b><i>Ferramentas para Georreferenciamento de imóveis rurais em Projetos de Assentamentos ou Projetos Fundiários, baseado no Manual Técnico para Georreferenciamento de Imóveis Rurais atualizado, do Instituto Nacional de Colonização e Reforma Agrária (INCRA)..</i><b>
@@ -1183,16 +1183,21 @@ Este projeto foi desenvolvido com a colaboração de diversos desenvolvedores e 
 
 ----
 ## Desenvolvedores:
-
-Maik Rodrigues
-<div style="text-align: center;"><a
- href="https://www.linkedin.com/in/maikrodriguess/"><img
- style="border: 0px solid ;width: 40px" alt="GeoRondonia no QGIS"
- title="Maik Rodrigues"
- src="https://user-images.githubusercontent.com/52215653/163875911-3ff4d34b-bf67-4b2b-9d2c-8525c1c011a6.png"></a>
-<br>
+<tr>
+    <td align="center">
+      <a href="https://www.linkedin.com/in/maikrodriguess/" title="defina o título do link">
+        <img src="https://github.com/user-attachments/assets/58f1a23e-fafb-4490-8c63-fc17d7c2939e" width="100px;" alt="Valdir"/><br>
+        <sub>
+          <b>Maik Rodrigues</b>
+        </sub>
+      </a>
+    </td>
+<table>
+  
+</table>
 
 ----
+
 ## 🤝 Colaboradores:
 Os seguintes colaboradores contribuíram diretamente para o desenvolvimento de funcionalidades específicas ou forneceram feedbacks valiosos:
 
