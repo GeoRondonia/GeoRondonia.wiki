@@ -1207,24 +1207,18 @@ https://user-images.githubusercontent.com/88212377/161396633-24f01f9c-a15b-46c8-
 </a>
 
 ----
-<a href="https://georondonia.ifro.edu.br/">
-      <img src="https://github.com/user-attachments/assets/2fc22e6f-8ec0-455c-b924-6e769b1d8f3b" alt=incra-ifro width="600" height="100">
-</a>
-
-
 
 ## Créditos
 
 Este projeto foi desenvolvido com a colaboração de diversos desenvolvedores e inspirado em ferramentas criadas por terceiros. Gostaríamos de expressar nossos sinceros agradecimentos a todos os envolvidos.
 
-----
 
 ## Ferramentas Base:
 Este plugin utiliza ou foi inspirado pelas seguintes ferramentas:
 
 * [GeoIncra](https://github.com/OpenGeoOne/GeoINCRA) : Ferramenta desenvolvida por Tiago Prudencio e Leandro França que serviu como base para o Gerador de ODS (GODS) e Banco de Dados GeoRural.
 
-----
+
 ## Colaboradores:
 Os seguintes colaboradores contribuíram diretamente para o desenvolvimento de funcionalidades específicas ou forneceram feedbacks valiosos:
 
@@ -1265,7 +1259,7 @@ Os seguintes colaboradores contribuíram diretamente para o desenvolvimento de f
   </tr>
 </table>
 
-----
+
 ## Desenvolvedores:
 
 <b>Maik Rodrigues</b>
@@ -1275,3 +1269,11 @@ Os seguintes colaboradores contribuíram diretamente para o desenvolvimento de f
  title="Leandro França"
  src="https://user-images.githubusercontent.com/25651083/178389727-7cf09fab-1c8f-4184-b80d-3a698de7c1be.png"></a>
 <br>
+
+---
+
+<p align="center">
+  <a href="https://georondonia.ifro.edu.br/">
+    <img src="https://github.com/user-attachments/assets/2fc22e6f-8ec0-455c-b924-6e769b1d8f3b" alt="incra-ifro" width="600" height="100">
+  </a>
+</p>
