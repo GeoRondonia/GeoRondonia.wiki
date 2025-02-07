@@ -1198,7 +1198,7 @@ Este projeto foi desenvolvido com a colaboração de diversos desenvolvedores e 
 
 ----
 
-## 🤝 Colaboradores:
+## Colaboradores:
 Os seguintes colaboradores contribuíram diretamente para o desenvolvimento de funcionalidades específicas ou forneceram feedbacks valiosos:
 
 <table>
