@@ -1195,22 +1195,17 @@ Este projeto foi desenvolvido com a colaboração de diversos desenvolvedores e 
 
 ----
 ## Desenvolvedores:
-<tr>
-    <td align="center">
-      <a href="https://www.linkedin.com/in/maikrodriguess/" title="defina o título do link">
-        <img src="https://github.com/user-attachments/assets/58f1a23e-fafb-4490-8c63-fc17d7c2939e" width="100px;" alt="Valdir"/><br>
-        <sub>
-          <b>Maik Rodrigues</b>
-        </sub>
-      </a>
-    </td>
-<table>
-  
-</table>
+
+Maik Rodrigues
+<div style="text-align: center;"><a
+ href="https://www.linkedin.com/in/maikrodriguess/"><img
+ style="border: 0px solid ;width: 40px" alt="GeoRondonia no QGIS"
+ title="Maik Rodrigues"
+ src="https://user-images.githubusercontent.com/52215653/163875911-3ff4d34b-bf67-4b2b-9d2c-8525c1c011a6.png"></a>
+<br>
 
 ----
-
-## Colaboradores:
+## 🤝 Colaboradores:
 Os seguintes colaboradores contribuíram diretamente para o desenvolvimento de funcionalidades específicas ou forneceram feedbacks valiosos:
 
 <table>
