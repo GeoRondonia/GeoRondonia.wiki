@@ -1190,24 +1190,6 @@ https://user-images.githubusercontent.com/88212377/161396633-24f01f9c-a15b-46c8-
 
 ----
 
-## Conheça mais sobre o GeoRondônia
-
-
-* **Portal GeoRondônia:**
-
-<a href="https://georondonia.ifro.edu.br/">
-    <img src="https://github.com/user-attachments/assets/a398afe8-3bb2-4c0e-8027-2d8db6e21faa" alt="Portal Mobile ‐ Feito com o Clipchamp" width="240" height="426">
-</a>
-
-
-* **Instagram**
-  
-<a href="https://instagram.com/projetogeorondonia/">
-    <img src="https://github.com/user-attachments/assets/b616affa-cb23-49bc-9cae-ddc44ce229a6" alt="Teste" width="240" height="426">
-</a>
-
-----
-
 ## Créditos
 
 Este projeto foi desenvolvido com a colaboração de diversos desenvolvedores e inspirado em ferramentas criadas por terceiros. Gostaríamos de expressar nossos sinceros agradecimentos a todos os envolvidos.
@@ -1269,6 +1251,23 @@ Os seguintes colaboradores contribuíram diretamente para o desenvolvimento de f
  title="Leandro França"
  src="https://user-images.githubusercontent.com/25651083/178389727-7cf09fab-1c8f-4184-b80d-3a698de7c1be.png"></a>
 <br>
+
+## Conheça mais sobre o GeoRondônia:
+
+<div style="display: flex; justify-content: center; align-items: center;">
+  <a href="http://georondonia.ifro.edu.br/">
+    <img style="width: 40px; margin: 0 10px;" alt="GeoRonônia no QGIS" title="GeoRondônia-Portal" src="https://github.com/user-attachments/assets/5006adec-8fb8-4faa-8c54-4c738a8b04dc">
+  </a>
+
+  <a href="https://www.youtube.com/@GeorondoniaOficial">
+    <img style="width: 40px; margin: 0 10px;" alt="GeoRonônia no QGIS" title="GeoRondônia-Youtube" src="https://github.com/user-attachments/assets/52d3c727-f93d-47c3-8ec4-b1564ae92a1c">
+  </a>
+  
+  <a href="https://www.instagram.com/projetogeorondonia/">
+    <img style="width: 40px; margin: 0 10px;" alt="GeoRonônia no QGIS" title="GeoRondônia-Instagram" src="https://github.com/user-attachments/assets/f7100cdd-fa9f-4e9e-a396-6d50f558b3f8">
+  </a>
+</div>
+
 
 ---
 
