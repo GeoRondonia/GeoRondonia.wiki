@@ -1199,7 +1199,8 @@ Este projeto foi desenvolvido com a colaboração de diversos desenvolvedores e 
 ## Ferramentas Base:
 Este plugin utiliza ou foi inspirado pelas seguintes ferramentas:
 
-* [GeoIncra](https://github.com/OpenGeoOne/GeoINCRA) : Ferramenta desenvolvida por Tiago Prudencio e Leandro França que serviu como base para o Gerador de ODS (GODS) e Banco de Dados GeoRural.
+* [GeoINCRA](https://github.com/OpenGeoOne/GeoINCRA)
+* [GeoCAR](https://github.com/OpenGeoOne/GeoCAR)
 
 
 ## Colaboradores:
@@ -1241,6 +1242,18 @@ Os seguintes colaboradores contribuíram diretamente para o desenvolvimento de f
       </a>
     </td>
   </tr>
+</table>
+
+<table>
+ <tr>
+    <td align="center">
+      <a href="https://www.linkedin.com/company/geoone/" title="GeoOne">
+        <img src="https://media.licdn.com/dms/image/v2/C4D0BAQHQ3-cDOjaoxA/company-logo_200_200/company-logo_200_200/0/1640377252016/geoone_logo?e=1749081600&v=beta&t=XfrQTlfBVePzEEtQiOKxAovkwAl6p0EZWJX6O3KbnfQ" width="100px;" alt="Valdir"/><br>
+        <sub>
+          <b>GeoOne</b>
+        </sub>
+      </a>
+    </td>    
 </table>
 
 
