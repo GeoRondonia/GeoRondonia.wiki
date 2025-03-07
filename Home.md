@@ -1184,9 +1184,53 @@ https://user-images.githubusercontent.com/88212377/161396633-24f01f9c-a15b-46c8-
 
 
 ### ⚙️ Validação de Geometrias
-A ferramenta de validação de geometrias é uma ferramenta útil para garantir que todas as geometrias sejam validas. Verifica a validade das geometrias em uma camada vetorial. Feições com geometrias inválidas serão selecionadas na tabela de atributos.
 
-<img src="https://github.com/user-attachments/assets/7e2a2f5a-0570-40cc-9993-9163ba1a7e83" alt="CheckInvalidGeometry" width="420" height="auto">
+#### Descrição
+Este plugin para QGIS oferece uma ferramenta eficiente para validar geometrias em camadas vetoriais. Ele é essencial para garantir a integridade dos dados geoespaciais em seus projetos.
+
+#### Funcionalidades Principais
+1. Verificação de Geometrias Inválidas
+   
+O plugin analisa todas as feições em uma camada vetorial selecionada, identificando e selecionando aquelas com geometrias inválidas na tabela de atributos.
+
+<img src="https://i.postimg.cc/y6t61TZx/Check-Invalid-Geometry1.jpg" alt="CheckInvalidGeometry" width="850" height="auto">
+
+Imagem 1: Projeto aberto: Seleção de geometrias invalidas
+
+#### 2. Relatório Detalhado
+Após a análise, o plugin gera um relatório na tela de log, listando:
+
+* Todas as feições inválidas encontradas
+* A quantidade total de geometrias inválidas
+* O ID de cada feição com problema
+  
+<img src="https://i.postimg.cc/wvMKnFh9/Check-Invalid-Geometry2.jpg" alt="CheckInvalidGeometry" width="850" height="auto">
+
+Imagem 2: Exemplo de relatório na tela de log
+
+#### 3. Detecção de Geometrias "Fantasmas" 👻
+
+Um diferencial único deste plugin é a capacidade de identificar geometrias "fantasmas". Estas são entradas na tabela de atributos que não possuem uma geometria associada, um problema comum mas frequentemente negligenciado em dados geoespaciais.
+
+<img src="https://i.postimg.cc/h4pyTCr4/Check-Invalid-Geometry3.jpg" alt="CheckInvalidGeometry" width="850" height="auto">
+
+Imagem 3: Exemplo de geometrias "fantasmas" detectadas na tabela de atributo
+
+**Tratamento de Geometrias "Fantasmas**
+
+Se o projeto contiver geometrias "fantasmas" (registros na tabela de atributos sem geometria associada), recomenda-se sua remoção para prevenir problemas futuros. Estas entradas podem ser eliminadas diretamente da tabela de atributos, seguindo estas etapas:
+
+* Abra a tabela de atributos da camada em questão.
+
+* Ative o modo de edição.
+
+* Selecione as geometrias "fantasmas" identificadas pelo plugin.
+
+* Use a função "Deletar feições selecionadas" para removê-las.
+
+* Salve as edições e desative o modo de edição.
+
+Esta limpeza ajuda a manter a integridade dos dados e evita erros em análises espaciais posteriores.
 
 
 ----
