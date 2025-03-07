@@ -1183,7 +1183,7 @@ Observação: Também podem ser utilizadas as camadas “hist_vertice”, “his
 https://user-images.githubusercontent.com/88212377/161396633-24f01f9c-a15b-46c8-84db-c4a6acd49a27.mp4
 
 
-### ⚙️ Validação de Geometrias
+###  Validação de Geometrias
 
 #### Descrição
 Este plugin para QGIS oferece uma ferramenta eficiente para validar geometrias em camadas vetoriais. Ele é essencial para garantir a integridade dos dados geoespaciais em seus projetos.
