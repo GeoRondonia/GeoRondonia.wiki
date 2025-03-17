@@ -1234,7 +1234,7 @@ Se o projeto contiver geometrias "fantasmas" (registros na tabela de atributos s
 
 Esta limpeza ajuda a manter a integridade dos dados e evita erros em análises espaciais posteriores.
 
-### ⚙️ Prepara KML para o CAR 
+### Prepara KML para o CAR 
 Este plugin permite exportar feições selecionadas de camadas vetoriais do QGIS para arquivos KML, filtrando apenas as feições dentro do perímetro de uma camada de máscara. Suporta geometrias de **ponto , linha e polígono** , garantindo a compatibilidade com o padrão WGS84 (EPSG:4326).
 
 #### Funcionalidades Principais
