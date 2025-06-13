@@ -1,13 +1,16 @@
 
 <!-- PROJECT LOGO -->
 <p align="center">
-    <img src="https://github.com/user-attachments/assets/070b1a59-b926-4d04-8794-43122b1a8d84" alt="Logo" width="90" height="75">
+  <a href="https://georondonia.ifro.edu.br">
+    <img src="https://i.postimg.cc/NMhd2WSQ/LOGO-ORIGINAL.png" alt="Logo" width="90" height="75">
+  </a>
   <h3 align="center">GeoRondônia</h3>
   <p align="center">
-    <b><i>Ferramentas para Georreferenciamento de imóveis rurais em Projetos de Assentamentos ou Projetos Fundiários, baseado no Manual Técnico para Georreferenciamento de Imóveis Rurais atualizado, do Instituto Nacional de Colonização e Reforma Agrária (INCRA)..</i><b>
+    <b><i>Ferramentas para Georreferenciamento de imóveis rurais em Projetos de Assentamentos ou Projetos Fundiários, desenvolvido em parceria com o projeto georondonia, baseado no Manual Técnico para Georreferenciamento de Imóveis Rurais atualizado, do Instituto Nacional de Colonização e Reforma Agrária (INCRA)</i><b>
     <br />
   </p>
 </p>
+
 
 <!-- TABLE OF CONTENTS -->
 <details open="open">
@@ -1369,7 +1372,7 @@ Os seguintes colaboradores contribuíram diretamente para o desenvolvimento de f
  <tr>
     <td align="center">
       <a href="https://www.linkedin.com/company/geoone/" title="GeoOne">
-        <img src="https://media.licdn.com/dms/image/v2/C4D0BAQHQ3-cDOjaoxA/company-logo_200_200/company-logo_200_200/0/1640377252016/geoone_logo?e=1749081600&v=beta&t=XfrQTlfBVePzEEtQiOKxAovkwAl6p0EZWJX6O3KbnfQ" width="110px;" alt="GeoOne"/><br>
+        <img src="https://i.postimg.cc/hvj3b9Dr/geoone-logo.jpg" width="110px;" alt="GeoOne"/><br>
         <sub>
           <b>GeoOne</b>
         </sub>
@@ -1385,6 +1388,14 @@ Os seguintes colaboradores contribuíram diretamente para o desenvolvimento de f
  href="https://www.linkedin.com/in/maikrodriguess/"><img
  style="border: 0px solid ;width: 2px" alt="GeoRonônia no QGIS"
  title="Leandro França"
+ src="https://user-images.githubusercontent.com/25651083/178389727-7cf09fab-1c8f-4184-b80d-3a698de7c1be.png"></a>
+<br>
+
+<b>Bárbara Laura</b>
+<div style="text-align: center;"><a
+ href="https://www.linkedin.com/in/barbara-laura-tavares"><img
+ style="border: 0px solid ;width: 40px" alt="GeoRonônia no QGIS"
+ title="Bárbara Laura"
  src="https://user-images.githubusercontent.com/25651083/178389727-7cf09fab-1c8f-4184-b80d-3a698de7c1be.png"></a>
 <br>
 
